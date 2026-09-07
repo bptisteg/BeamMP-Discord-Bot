@@ -1,0 +1,184 @@
+{
+  "triggers": [
+    {
+      "name": "Update",
+      "enabled": false,
+      "keywords": [
+        "Update",
+        "update",
+        "Updates",
+        "updates"
+      ],
+      "embed": {
+        "color": "#db740e",
+        "url": "https://canary.discord.com/channels/601558901657305098/697596153943949352",
+        "author": {
+          "name": "BeamMP Updates",
+          "iconURL": "https://i.imgur.com/o9kBvHM.png"
+        },
+        "description": "## ⚠️ BeamMP is not yet compatible with BeamNG 0.38\n- Please keep an eye on <#697596153943949352> for update announcements.\n\n> We __promise__, we'll let you know as soon as the __release is ready.__\nThanks for your patience!\n-# Please Note: We are a volunteer team and are doing this all in our free time on top of our full-time jobs and/or studies. Historically, our compatibility updates have typically been pushed same-day, so please be patient with us as we work to get this ready for you.",
+        "footer": {
+          "text": "BeamMP Compatibility Update: BeamNG 0.38",
+          "iconURL": "https://i.imgur.com/o9kBvHM.png"
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "keywords": [
+        "Patreon",
+        "donate",
+        "patrons",
+        "patreon",
+        "DONATE",
+        "PATRONS",
+        "Patreon",
+        "patreon.com",
+        "support beammp"
+      ],
+      "embed": {
+        "color": "#db740e",
+        "author": {
+          "name": "BeamMP Patreon",
+          "iconURL": "https://i.imgur.com/o9kBvHM.png"
+        },
+        "url": "https://www.patreon.com/c/beammp/membership",
+        "description": "### Support BeamMP and __unlock perks__ :\n- Early client updates\n- Priority joining\n- Purple in‑game tag\n- Extra vehicle spawns\n- Player limit bypass\n\n<:warn:1416808481071038617> To have benefits linked automatically, **use the same email address** on Patreon and on your Forum/BeamMP account. If they differ, syncing will fail.\n- Visit this FAQ channel https://ptb.discord.com/channels/601558901657305098/1397544504784982156 for more information about the sync process.\n### > [**Become a donator here**](https://www.patreon.com/c/beammp/membership)",
+        "footer": {
+          "text": "Thank you for supporting BeamMP!",
+          "iconURL": "https://i.imgur.com/o9kBvHM.png"
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "keywords": [
+        "Merch",
+        "merch",
+        "MERCH",
+        "merchandise",
+        "Merchandise",
+        "MERCHANDISE",
+        "merch store",
+        "Merch store",
+        "MERCH STORE",
+        "merchandise store",
+        "Merchandise store",
+        "MERCHANDISE STORE",
+        "shop",
+        "Shop",
+        "SHOP",
+        "store",
+        "Store",
+        "STORE",
+        "beammp merch",
+        "BeamMP merch",
+        "BEAMMP MERCH",
+        "beammp merchandise",
+        "BeamMP merchandise",
+        "BEAMMP MERCHANDISE"
+      ],
+      "embed": {
+        "color": "#db740e",
+        "author": {
+          "name": "BeamMP Merch Store",
+          "iconURL": "https://i.imgur.com/o9kBvHM.png"
+        },
+        "url": "https://store.beammp.com/en-usd",
+        "description": "### Our __Merch Store__ :\n- Apparel, accessories, mugs and more\n- Multiple currencies supported\n- Worldwide shipping\n... and a few more!\n### > [**Visit the store here**](https://store.beammp.com/en-usd)",
+        "footer": {
+          "text": "Thank you for supporting BeamMP!",
+          "iconURL": "https://i.imgur.com/o9kBvHM.png"
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "keywords": [
+        "EA tag",
+        "ea tag",
+        "EA TAG",
+        "ea-tag",
+        "EA-TAG",
+        "ea_tag",
+        "EA_TAG",
+        "early access tag",
+        "Early Access tag",
+        "EARLY ACCESS TAG",
+        "early-access tag",
+        "Early-Access tag",
+        "EARLY-ACCESS TAG",
+        "early_access tag",
+        "Early_Access tag",
+        "EARLY_ACCESS TAG",
+        "tag ea",
+        "Tag EA",
+        "TAG EA",
+        "tag early access",
+        "Tag Early Access",
+        "TAG EARLY ACCESS"
+      ],
+      "embed": {
+        "color": "#db740e",
+        "author": {
+          "name": "BeamMP EA Tag in-Game",
+          "iconURL": "https://i.imgur.com/o9kBvHM.png"
+        },
+        "description": "### How to get the Early Access (EA) __tag in-game__ :\nYou must either **be subscribed to our Patreon (from $1)** or **boost this BeamMP server**.\n\n<:warn:1416808481071038617> Please ensure your **Discord ↔ Patreon ↔ Forum/BeamMP** accounts are properly linked. The email address used on Patreon must be **the same** as on your Forum/BeamMP account so the sync works.\n- Visit this FAQ channel https://ptb.discord.com/channels/601558901657305098/1397544504784982156 for more information about the sync process.\n### > [**View our Patreon here**](https://www.patreon.com/c/beammp/membership)",
+        "url": "https://www.patreon.com/c/beammp/membership",
+        "footer": {
+          "text": "Thank you for supporting BeamMP!",
+          "iconURL": "https://i.imgur.com/o9kBvHM.png"
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "keywords": [
+        "Tag purple",
+        "tag purple",
+        "TAG PURPLE",
+        "purple tag",
+        "Purple tag",
+        "PURPLE TAG",
+        "purple-tag",
+        "Purple-tag",
+        "PURPLE-TAG",
+        "purple_tag",
+        "Purple_tag",
+        "PURPLE_TAG",
+        "purple role",
+        "Purple role",
+        "PURPLE ROLE",
+        "purple rank",
+        "Purple rank",
+        "PURPLE RANK",
+        "purple member",
+        "Purple member",
+        "PURPLE MEMBER",
+        "purple supporter",
+        "Purple supporter",
+        "PURPLE SUPPORTER"
+      ],
+      "embed": {
+        "color": "#db740e",
+        "author": {
+          "name": "BeamMP EA Tag in-Game",
+          "iconURL": "https://i.imgur.com/o9kBvHM.png"
+        },
+        "description": "### How to get the Early Access (EA) tag __in-game__ :\nYou must either **be subscribed to our Patreon (from $1)** or **boost this BeamMP server**.\n\n<:warn:1416808481071038617> Please ensure your **Discord ↔ Patreon ↔ Forum/BeamMP** accounts are properly linked. The email address used on Patreon must be **the same** as on your Forum/BeamMP account so the sync works.\n- Visit this FAQ channel https://ptb.discord.com/channels/601558901657305098/1397544504784982156 for more information about the sync process.\n### > [**View our Patreon here**](https://www.patreon.com/c/beammp/membership)",
+        "url": "https://www.patreon.com/c/beammp/membership",
+        "footer": {
+          "text": "Thank you for supporting BeamMP!",
+          "iconURL": "https://i.imgur.com/o9kBvHM.png"
+        }
+      }
+    }
+  ],
+  "cooldownSeconds": 55,
+  "cooldownScope": "userInChannel",
+  "caseInsensitive": false,
+  "requireWholeWord": false,
+  "allowedChannels": [],
+  "blockedChannels": []
+}
