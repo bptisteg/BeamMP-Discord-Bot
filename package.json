@@ -1,0 +1,32 @@
+{
+  "name": "beamp-discord-bot",
+  "version": "1.0.0",
+  "description": "BeamMP Discord Message Bot",
+  "main": "index.js",
+  "license": "ISC",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js",
+    "test": "node --check index.js",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  },
+  "keywords": [],
+  "author": "Baptiste G.",
+  "dependencies": {
+    "@discordjs/rest": "^2.3.0",
+    "discord-api-types": "^0.37.106",
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.2"
+  },
+  "homepage": "https://github.com/bptisteg/BeamMP-Discord-Bot",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bptisteg/BeamMP-Discord-Bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bptisteg/BeamMP-Discord-Bot/issues"
+  }
+}
