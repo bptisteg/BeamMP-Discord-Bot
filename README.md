@@ -1,5 +1,5 @@
 # BeamMP Bot
 
-BeamMP Bot is an internal Discord tool built for the BeamMP community and team members. It helps streamline administration, community support, partner messaging, FAQ workflows, and collaboration between staff members across the BeamMP network.
+BeamMP Bot is an internal Discord tool developed for the BeamMP team. It is designed to assist with internal tasks such as sending messages, moderation, and general server management.
 
 # https://beammp.com
